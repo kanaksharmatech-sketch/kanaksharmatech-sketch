@@ -1,39 +1,50 @@
-<div align="left">
+<!-- Dynamic Animated Header -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:111827,100:0D1117&height=130&section=header&text=KANAK%20SHARMA&fontSize=44&fontColor=58A6FF&fontAlignY=45&desc=Always%20there%20to%20learn&descAlignY=75&descSize=16&descColor=8B949E&animation=fadeIn" width="100%"/>
+</div>
 
-# Kanak Sharma
-`CSE (AI & ML)` · `Java & C` · `Full-Stack Builder`
+<!-- Dynamic Typing Animation -->
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=3FB950&center=true&vCenter=true&width=640&lines=%3E_whoami+%E2%86%92+Kanak+Sharma+%7C+CSE+(AI+%26+ML);%3E_focus+%E2%86%92+DSA+in+Java+%26+Full-Stack+Web;%3E_building+%E2%86%92+AI-Powered+Student+Tools" alt="Typing SVG" />
+  </a>
+</p>
 
-*Always there to learn.*
+<!-- Clickable Quick Links -->
+<p align="center">
+  <a href="https://leetcode.com/u/Kanak_Sharma07/">
+    <img src="https://img.shields.io/badge/LeetCode-Kanak__Sharma07-161B22?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" />
+  </a>
+  <a href="https://github.com/kanaksharmatech-sketch/LeetCode-Solutions">
+    <img src="https://img.shields.io/badge/Repo-LeetCode--Solutions-161B22?style=for-the-badge&logo=github&logoColor=58A6FF" alt="LeetCode Solutions" />
+  </a>
+  <a href="https://github.com/lakshya-spec/Swapify">
+    <img src="https://img.shields.io/badge/Collab-Swapify-161B22?style=for-the-badge&logo=github&logoColor=3FB950" alt="Swapify" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=kanaksharmatech-sketch&label=VIEWS&color=161B22&labelColor=0D1117&style=for-the-badge" alt="Profile Views" />
+</p>
 
 ---
 
 <table>
 <tr>
-<td width="55%" valign="top">
+<td width="52%" valign="top">
 
-### About
+### `~/about-me`
 
-2nd-year Computer Science & Engineering student specializing in Artificial Intelligence and Machine Learning. I spend most of my time strengthening core DSA fundamentals in Java and building practical, AI-integrated web applications.
-
-- **Currently focused on:** Data Structures, Algorithms & Problem Solving
-- **Core Stack:** Java, C, HTML, CSS, JavaScript, Node.js, Express
-- **AI / APIs:** Google Gemini API
-- **Daily Grind:** [`LeetCode-Solutions`](https://github.com/kanaksharmatech-sketch/LeetCode-Solutions)
+- **Education:** 2nd-Year CSE (AI & ML Specialization)
+- **Daily Grind:** Solving LeetCode problems in **Java** with time & space complexity notes
+- **Languages:** `Java` `C` `JavaScript` `HTML5` `CSS3`
+- **Backend & AI:** `Node.js` `Express.js` `Google Gemini API`
+- **Tools:** `Git` `GitHub` `VS Code`
 
 </td>
-<td width="45%" valign="top">
+<td width="48%" valign="top">
 
-### Snapshot
+### `~/leetcode-live`
 
 <a href="https://leetcode.com/u/Kanak_Sharma07/">
-  <img src="https://leetcard.jacoblin.cool/Kanak_Sharma07?theme=dark&font=Fira%20Code&border=0&radius=6&bg=0D1117" width="100%" alt="LeetCode Stats" />
-</a>
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=kanaksharmatech-sketch&label=VIEWS&color=161B22&labelColor=0D1117&style=flat-square" alt="Profile Views" />
-<a href="https://leetcode.com/u/Kanak_Sharma07/">
-  <img src="https://img.shields.io/badge/LEETCODE-Kanak__Sharma07-161B22?style=flat-square&logo=leetcode&logoColor=FFFFFF&labelColor=0D1117" alt="LeetCode" />
+  <img src="https://leetcard.jacoblin.cool/Kanak_Sharma07?theme=dark&font=JetBrains%20Mono&border=0&radius=6&bg=0D1117" width="100%" alt="LeetCode Stats" />
 </a>
 
 </td>
@@ -42,35 +53,34 @@
 
 ---
 
-### Selected Work
+### `~/featured-builds`
 
 | Project | Summary | Stack |
 | :--- | :--- | :--- |
 | [**LeetCode-Solutions**](https://github.com/kanaksharmatech-sketch/LeetCode-Solutions) | Structured Java solutions with approaches, time & space complexity | `Java` `DSA` |
 | [**Swapify**](https://github.com/lakshya-spec/Swapify) | Collaborative web application | `HTML` `Web` |
-| **DeadlinePilot AI** | AI-powered deadline recovery and productivity web app | `JS` `Node.js` `Gemini API` |
-| **AI Career Fit Explorer** | Student career-guidance tool with quizzes and 3-day trial challenges | `Express` `LocalStorage` `AI` |
+| **DeadlinePilot AI** | AI-powered deadline recovery & productivity web app | `JS` `Node.js` `Gemini API` |
+| **AI Career Fit Explorer** | Student career-guidance tool with quizzes & 3-day trial challenges | `Express` `LocalStorage` `AI` |
 
 ---
 
-### GitHub Overview
+### `~/live-activity`
 
+<!-- Streak Stats (replaces broken github-readme-stats) -->
 <div align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=kanaksharmatech-sketch&show_icons=false&include_all_commits=true&bg_color=0D1117&title_color=E6EDF3&text_color=8B949E&border_color=30363D&border_radius=6" alt="GitHub Stats" />
-  &nbsp;
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kanaksharmatech-sketch&layout=compact&langs_count=6&bg_color=0D1117&title_color=E6EDF3&text_color=8B949E&border_color=30363D&border_radius=6" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com?user=kanaksharmatech-sketch&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=3FB950&currStreakLabel=58A6FF" width="90%" alt="GitHub Streak" />
 </div>
 
 <br/>
 
+<!-- Working Contribution Activity Graph -->
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kanaksharmatech-sketch&bg_color=0D1117&color=8B949E&line=E6EDF3&point=58A6FF&area=true&area_color=161B22&hide_border=false&border_color=30363D" width="100%" alt="Activity Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kanaksharmatech-sketch&bg_color=0D1117&color=8B949E&line=3FB950&point=58A6FF&area=true&area_color=161B22&hide_border=true" width="100%" alt="Contribution Graph" />
 </div>
 
 ---
 
+<!-- Clean Minimal Footer -->
 <p align="center">
-  <sub><code>kanaksharmatech-sketch</code> · Built with simplicity</sub>
+  <sub><code>kanaksharmatech-sketch</code> · Always there to learn</sub>
 </p>
-
-</div>
